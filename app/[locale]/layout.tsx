@@ -1,19 +1,13 @@
 import type { ReactNode } from "react"
 import { Analytics } from "@vercel/analytics/next"
-import { Open_Sans, Barlow_Semi_Condensed, Noto_Sans_Arabic } from "next/font/google"
+import { Inter, Noto_Sans_Arabic } from "next/font/google"
 import { CookieConsentBanner } from "@/components/cookie-consent-banner"
 import { LanguageProvider } from "@/contexts/language-context"
 import { buildOrganizationJsonLd } from "@/lib/seo"
 
-const openSans = Open_Sans({
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-open-sans",
-  weight: ["300", "400", "500", "600", "700"],
-})
-
-const barlowSemiCondensed = Barlow_Semi_Condensed({
-  subsets: ["latin"],
-  variable: "--font-barlow-semi",
+  variable: "--font-inter",
   weight: ["300", "400", "500", "600", "700"],
 })
 
@@ -52,7 +46,7 @@ export default async function LocaleLayout({
           __html: JSON.stringify(buildOrganizationJsonLd(locale)).replace(/</g, "\\u003c"),
         }}
       />
-      <div className={`${openSans.variable} ${barlowSemiCondensed.variable} ${notoSansArabic.variable} font-sans antialiased`}>
+      <div className={`${inter.variable} ${notoSansArabic.variable} font-sans antialiased`}>
         {children}
         <CookieConsentBanner />
       </div>

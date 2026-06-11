@@ -6,10 +6,10 @@ import { Building2, Landmark, Building } from "@/components/ui/app-icon"
 const translations = {
   en: {
     topBanner:
-      "FIDERE assists with the administration and coordination of client accounts and asset holding structures across major financial centres, subject to onboarding, compliance review and the requirements of the relevant financial institutions.",
-    title: "Coordinated account arrangements across key financial centres",
+      "Borderless banking services with instant settlement. FIDERE connects institutions and individuals in the digital economy in real-time, building a digital financial ecosystem. 24/7 infrastructure support with zero-fee instant transfers between FIDERE accounts.",
+    title: "A Unified Platform for All Your Asset Accounts",
     description:
-      "We support clients with the coordination of approved accounts in Hong Kong, Singapore, the United States and other relevant jurisdictions. Account, custody and payment services may be provided by regulated third-party institutions.",
+      "Our comprehensive trust platform enables you to manage accounts in Hong Kong, United States, and Singapore through a single interface, with coverage across major global financial centers.",
     accounts: [
       { id: "hk", title: "Hong Kong Account", icon: Building2 },
       { id: "us", title: "US Account", icon: Landmark },
@@ -18,10 +18,10 @@ const translations = {
   },
   "zh-CN": {
     topBanner:
-      "FIDERE 协助客户在主要金融中心进行账户与资产持有架构的行政管理与协调，须经客户准入、合规审查及相关金融机构的要求。",
-    title: "覆盖主要金融中心的账户协调安排",
+      "无边界银行服务，即时结算。FIDERE 实时互联数字经济中的机构与个人，构建数字金融生态。全年无休基础设施支持，FIDERE账户间即时转账零费用畅行。",
+    title: "一站式资产账户管理平台",
     description:
-      "我们支持客户协调位于香港、新加坡、美国及其他相关司法管辖区的获批账户。账户、托管及支付服务可能由受监管的第三方机构提供。",
+      "我们的综合信托平台让您能够通过单一界面管理香港、美国、新加坡银行账户，覆盖全球主要金融中心。",
     accounts: [
       { id: "hk", title: "香港账户", icon: Building2 },
       { id: "us", title: "美国账户", icon: Landmark },
@@ -30,10 +30,10 @@ const translations = {
   },
   "zh-TW": {
     topBanner:
-      "FIDERE 協助客戶在主要金融中心進行帳戶與資產持有架構的行政管理與協調，須經客戶准入、合規審查及相關金融機構的要求。",
-    title: "覆蓋主要金融中心的帳戶協調安排",
+      "無邊界銀行服務，即時結算。FIDERE 實時互聯數字經濟中的機構與個人，構建數字金融生態。全年無休基礎設施支持，FIDERE帳戶間即時轉帳零費用暢行。",
+    title: "一站式資產帳戶管理平台",
     description:
-      "我們支持客戶協調位於香港、新加坡、美國及其他相關司法管轄區的獲批帳戶。帳戶、託管及支付服務可能由受監管的第三方機構提供。",
+      "我們的綜合信託平台讓您能夠通過單一界面管理香港、美國、新加坡銀行帳戶，覆蓋全球主要金融中心。",
     accounts: [
       { id: "hk", title: "香港帳戶", icon: Building2 },
       { id: "us", title: "美國帳戶", icon: Landmark },
@@ -42,10 +42,10 @@ const translations = {
   },
   ar: {
     topBanner:
-      "تساعد FIDERE في إدارة وتنسيق حسابات العملاء وهياكل حيازة الأصول عبر المراكز المالية الرئيسية، رهناً بإجراءات القبول والمراجعة الامتثالية ومتطلبات المؤسسات المالية المعنية.",
-    title: "ترتيبات حسابات منسقة عبر المراكز المالية الرئيسية",
+      "خدمات مصرفية عابرة للحدود مع تسوية فورية. تربط FIDERE المؤسسات والأفراد في الاقتصاد الرقمي في الوقت الفعلي، مع دعم بنية تحتية على مدار الساعة وتحويلات فورية بدون رسوم بين حسابات FIDERE.",
+    title: "منصة موحدة لجميع حسابات أصولك",
     description:
-      "ندعم عملاءنا في تنسيق الحسابات المعتمدة في هونغ كونغ وسنغافورة والولايات المتحدة وولايات قضائية أخرى ذات صلة. قد تُقدَّم خدمات الحسابات والحفظ والمدفوعات من قبل مؤسسات خارجية خاضعة للتنظيم.",
+      "تمكّنك منصة الائتمان الشاملة لدينا من إدارة حسابات هونغ كونغ والولايات المتحدة وسنغافورة عبر واجهة واحدة تغطي مراكز مالية عالمية رئيسية.",
     accounts: [
       { id: "hk", title: "حساب هونغ كونغ", icon: Building2 },
       { id: "us", title: "حساب الولايات المتحدة", icon: Landmark },
@@ -68,7 +68,7 @@ export function OffshoreOverview() {
         <div className="flex flex-col lg:flex-row items-start gap-10 lg:gap-16">
           {/* Left Side - Title and Description */}
           <div className="flex-1 max-w-xl">
-            <h2 className="text-3xl md:text-4xl lg:text-[42px] font-semibold text-[#0b1f33] leading-tight mb-6">
+            <h2 className="text-3xl md:text-4xl lg:text-[42px] font-semibold text-[#07072d] leading-tight mb-6">
               {t.title}
             </h2>
             <p className="text-gray-600 text-lg leading-relaxed">{t.description}</p>
@@ -78,7 +78,7 @@ export function OffshoreOverview() {
           <div className="flex-1 flex items-start justify-center pt-1">
             <div className="relative flex items-center gap-4">
               {/* Central Hub - FIDERE Logo */}
-              <div className="relative z-10 w-32 h-32 md:w-40 md:h-40 rounded-full bg-[#0b1f33] flex items-center justify-center shadow-lg">
+              <div className="relative z-10 w-32 h-32 md:w-40 md:h-40 rounded-full bg-[#4357ef] flex items-center justify-center shadow-lg">
                 <span className="text-white text-2xl md:text-3xl font-semibold tracking-wide">FIDERE</span>
               </div>
 

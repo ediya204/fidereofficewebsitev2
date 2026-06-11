@@ -288,13 +288,13 @@ export function FamilyOfficeContent() {
         <div className="absolute inset-0 bg-black/0" />
         <div className="relative z-10 container mx-auto px-6 max-w-4xl animate-fade-in">
           <div className="flex items-center gap-3 mb-6">
-            <div className="w-8 h-px bg-[#0b1f33]" />
-            <span className="text-[#0b1f33] text-sm tracking-widest">{t.heroLabel}</span>
+            <div className="w-8 h-px bg-[#4357ef]" />
+            <span className="text-[#4357ef] text-sm tracking-widest">{t.heroLabel}</span>
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-semibold leading-tight mb-6">
             <span className="text-white">{t.heroTitlePart1}</span>
             <br />
-            <span className="text-[#0b1f33]">{t.heroTitleHighlight}</span>
+            <span className="text-[#4357ef]">{t.heroTitleHighlight}</span>
           </h1>
           <p className="text-white/90 text-lg md:text-xl mb-4">{t.heroSubtitle}</p>
           <p className="text-white/70 text-base md:text-lg max-w-2xl">{t.heroDescription}</p>

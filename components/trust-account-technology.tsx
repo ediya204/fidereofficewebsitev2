@@ -177,7 +177,7 @@ export function TrustAccountTechnology() {
     <section className="py-24 bg-white">
       <div className="container mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="inline-block px-4 py-1.5 bg-[#0b1f33]/10 text-[#0b1f33] text-sm font-medium rounded-full mb-4">
+          <span className="inline-block px-4 py-1.5 bg-[#2563EB]/10 text-[#2563EB] text-sm font-medium rounded-full mb-4">
             {t.label}
           </span>
           <h2 className="text-3xl md:text-5xl font-bold text-[#0a0a1a] mb-6">{t.title}</h2>
@@ -190,8 +190,8 @@ export function TrustAccountTechnology() {
               key={index}
               className="group p-8 rounded-2xl bg-[#f8f9fb] hover:bg-[#0a0a1a] transition-all duration-300"
             >
-              <div className="w-14 h-14 rounded-xl bg-[#0b1f33]/10 group-hover:bg-[#0b1f33] flex items-center justify-center mb-6 transition-colors">
-                <feature.icon className="w-7 h-7 text-[#0b1f33] group-hover:text-white transition-colors" />
+              <div className="w-14 h-14 rounded-xl bg-[#2563EB]/10 group-hover:bg-[#2563EB] flex items-center justify-center mb-6 transition-colors">
+                <feature.icon className="w-7 h-7 text-[#2563EB] group-hover:text-white transition-colors" />
               </div>
               <h3 className="text-xl font-bold text-[#0a0a1a] group-hover:text-white mb-4 transition-colors">
                 {feature.title}
@@ -202,7 +202,7 @@ export function TrustAccountTechnology() {
                     key={pointIndex}
                     className="flex items-start gap-3 text-gray-600 group-hover:text-white/70 transition-colors"
                   >
-                    <div className="w-1.5 h-1.5 rounded-full bg-[#0b1f33] mt-2 flex-shrink-0" />
+                    <div className="w-1.5 h-1.5 rounded-full bg-[#2563EB] mt-2 flex-shrink-0" />
                     <span>{point}</span>
                   </li>
                 ))}

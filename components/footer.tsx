@@ -2,130 +2,149 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
+import { MapPin, Mail, Phone } from "@/components/ui/app-icon"
 import { useLanguage } from "@/contexts/language-context"
-import { corePath, type CorePage } from "@/lib/paths"
+import { getTranslation } from "@/lib/translations"
 
 export function Footer() {
   const { language, locale } = useLanguage()
   const pathname = usePathname()
+  const t = getTranslation(language)
 
   const isLocalizedPath = ["en", "cn", "tc", "ar"].includes(pathname.split("/")[1] || "")
-  const href = (page: CorePage) => corePath(page, isLocalizedPath ? locale : undefined)
-  const legalHref = (path: string) => (isLocalizedPath ? `/${locale}${path}` : `/${locale ?? "en"}${path}`)
+  const localizedPathMap: Record<string, string> = {
+    "/services": "/solutions",
+    "/compliance": "/compliance-kyc",
+    "/asset-management": "/wealth-management",
+  }
+  const localePath = (path: string) => {
+    if (path === "/login") return "/login"
+    if (!isLocalizedPath) return path
+    return `/${locale}${localizedPathMap[path] ?? path}`
+  }
 
-  const label = (en: string, cn: string, tc: string, ar: string) =>
-    language === "zh-CN" ? cn : language === "zh-TW" ? tc : language === "ar" ? ar : en
-
-  const companyLinks = [
-    { label: label("Home", "首页", "首頁", "الرئيسية"), href: href("home") },
-    { label: label("Solutions", "解决方案", "解決方案", "الحلول"), href: href("solutions") },
-    { label: label("About", "关于我们", "關於我們", "من نحن"), href: href("about") },
-    { label: label("Compliance", "合规", "合規", "الامتثال"), href: href("compliance") },
-    { label: label("Wealth Governance", "财富治理", "財富治理", "حوكمة الثروات"), href: href("wealth") },
-    { label: label("Contact Us", "联系我们", "聯繫我們", "اتصل بنا"), href: href("contact") },
-    { label: label("Client Portal", "客户门户", "客戶門戶", "بوابة العملاء"), href: href("login") },
+  const leftLinks = [
+    { label: language === "ar" ? "الرئيسية" : language === "zh-CN" ? "首页" : language === "zh-TW" ? "首頁" : "Home", href: localePath("/") },
+    { label: language === "ar" ? "من نحن" : language === "zh-CN" ? "关于我们" : language === "zh-TW" ? "關於我們" : "About", href: localePath("/about") },
+    { label: t.nav.solutions, href: localePath("/services") },
+    { label: language === "ar" ? "الامتثال" : language === "zh-CN" ? "合规" : language === "zh-TW" ? "合規" : "Compliance", href: localePath("/compliance") },
   ]
 
-  const legalLinks = [
-    { label: label("Privacy Policy", "隐私政策", "隱私政策", "سياسة الخصوصية"), href: legalHref("/privacy") },
-    { label: label("Disclaimer", "免责条款", "免責條款", "إخلاء المسؤولية"), href: legalHref("/disclaimer") },
-    { label: label("Terms & Conditions", "条款与细则", "條款與細則", "الشروط والأحكام"), href: legalHref("/terms") },
+  const rightLinks = [
     {
-      label: label("Regulatory Status", "监管与牌照", "監管與牌照", "الوضع التنظيمي"),
-      href: legalHref("/regulatory-status"),
+      label:
+        language === "ar"
+          ? "إدارة الثروات"
+          : language === "zh-CN"
+            ? "财富管理"
+            : language === "zh-TW"
+              ? "財富管理"
+              : "Wealth Management",
+      href: localePath("/asset-management"),
     },
     {
-      label: label("Compliance & KYC", "合规与KYC", "合規與KYC", "الامتثال و KYC"),
-      href: legalHref("/compliance-kyc"),
+      label: t.nav.contactUs,
+      href: localePath("/contact"),
     },
-    { label: label("Risk & Fees", "风险与费用", "風險與費用", "المخاطر والرسوم"), href: legalHref("/risk-fees") },
+    {
+      label: t.nav.login,
+      href: localePath("/login"),
+    },
   ]
 
   return (
-    <footer className="bg-navy text-white">
-      <div className="container-page py-16 lg:py-20">
-        <div className="grid gap-12 lg:grid-cols-12">
-          {/* Company identity */}
-          <div className="lg:col-span-5">
-            <p className="text-xl font-bold tracking-[0.08em] text-white">FIDERE</p>
-            <p className="mt-1 text-[11px] font-medium uppercase tracking-[0.22em] text-gold-soft">Trust Limited</p>
-            <p className="mt-6 max-w-sm text-sm leading-relaxed text-white/70">
-              A Hong Kong trust services provider supporting families, entrepreneurs and corporate clients with trust
-              administration, cross-border asset coordination and long-term wealth governance.
-            </p>
-            <address className="mt-8 space-y-2 text-sm not-italic leading-relaxed text-white/70">
-              <p>Room 32, 1/F, Kaiser Estate Phase 3,</p>
-              <p>11 Hok Yuen Street, Hung Hom, Kowloon, Hong Kong</p>
-              <p>
-                <a href="mailto:info@fideretrust.com" className="transition-colors hover:text-gold-soft">
+    <footer className="bg-white py-20">
+      <div className="container mx-auto px-6">
+        <div className="flex flex-col lg:flex-row lg:justify-between lg:items-start gap-12 mb-20">
+          {/* Left side - Bold headline */}
+          <div className="lg:max-w-md">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
+              FIDERE TRUST LIMITED
+            </h2>
+            <div className="mt-6 text-sm text-gray-600 space-y-3">
+              <div className="flex items-start gap-2">
+                <MapPin className="h-4 w-4 mt-0.5 text-[#2563EB] flex-shrink-0" />
+                <p>RM 32, 1/F, Kaiser Estate Phase 3, KT Hok Yuen Street, Hung Hom, Hong Kong</p>
+              </div>
+              <div className="flex items-center gap-2">
+                <Mail className="h-4 w-4 text-[#2563EB] flex-shrink-0" />
+                <a href="mailto:info@fideretrust.com" className="hover:text-indigo-600 transition-colors">
                   info@fideretrust.com
                 </a>
-              </p>
-              <p>
-                <a href="tel:+85251286593" className="transition-colors hover:text-gold-soft">
+              </div>
+              <div className="flex items-center gap-2">
+                <Phone className="h-4 w-4 text-[#2563EB] flex-shrink-0" />
+                <a href="tel:+85251286593" className="hover:text-indigo-600 transition-colors">
                   +852 5128 6593
                 </a>
-              </p>
-            </address>
+              </div>
+            </div>
           </div>
 
-          {/* Navigation */}
-          <div className="lg:col-span-3">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/50">
-              {label("Company", "公司", "公司", "الشركة")}
-            </p>
-            <ul className="mt-5 space-y-3">
-              {companyLinks.map((link) => (
-                <li key={link.label}>
-                  <Link href={link.href} className="text-sm text-white/80 transition-colors hover:text-gold-soft">
+          {/* Right side - Two columns of links */}
+          <div className="flex gap-16 md:gap-24">
+            {/* First column */}
+            <ul className="space-y-3">
+              {leftLinks.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-gray-900 underline underline-offset-4 hover:text-indigo-600 transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+
+            {/* Second column */}
+            <ul className="space-y-3">
+              {rightLinks.map((link, index) => (
+                <li key={index}>
+                  <Link
+                    href={link.href}
+                    className="text-gray-900 underline underline-offset-4 hover:text-indigo-600 transition-colors"
+                  >
                     {link.label}
                   </Link>
                 </li>
               ))}
             </ul>
           </div>
+        </div>
 
-          {/* Legal */}
-          <div className="lg:col-span-4">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/50">
-              {label("Legal & Regulatory", "法律与监管", "法律與監管", "القانونية والتنظيمية")}
-            </p>
-            <ul className="mt-5 space-y-3">
-              {legalLinks.map((link) => (
-                <li key={link.label}>
-                  <Link href={link.href} className="text-sm text-white/80 transition-colors hover:text-gold-soft">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+        <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-6 pt-8 border-t border-gray-200">
+          {/* Copyright and Privacy */}
+          <div className="flex flex-wrap items-center gap-2 text-sm text-gray-600">
+            <span>&copy; {new Date().getFullYear()} FIDERE TRUST LIMITED</span>
+            <span>|</span>
+            <Link href={localePath("/privacy")} className="text-indigo-600 hover:text-indigo-700 transition-colors">
+              {language === "ar" ? "سياسة الخصوصية" : language === "zh-CN" ? "隐私政策" : language === "zh-TW" ? "隱私政策" : "Privacy Policy"}
+            </Link>
+            <span>|</span>
+            <Link href={localePath("/disclaimer")} className="text-indigo-600 hover:text-indigo-700 transition-colors">
+              {language === "ar" ? "إخلاء المسؤولية" : language === "zh-CN" ? "免责条款" : language === "zh-TW" ? "免責條款" : "Disclaimer"}
+            </Link>
+            <span>|</span>
+            <Link href={localePath("/terms")} className="text-indigo-600 hover:text-indigo-700 transition-colors">
+              {language === "ar" ? "الشروط والأحكام" : language === "zh-CN" ? "条款与细则" : language === "zh-TW" ? "條款與細則" : "Terms & Conditions"}
+            </Link>
+            <span>|</span>
+            <Link href={localePath("/regulatory-status")} className="text-indigo-600 hover:text-indigo-700 transition-colors">
+              {language === "ar" ? "الوضع التنظيمي" : language === "zh-CN" ? "监管与牌照" : language === "zh-TW" ? "監管與牌照" : "Regulatory Status"}
+            </Link>
+            <span>|</span>
+            <Link href={localePath("/compliance-kyc")} className="text-indigo-600 hover:text-indigo-700 transition-colors">
+              {language === "ar" ? "الامتثال و KYC" : language === "zh-CN" ? "合规与KYC" : language === "zh-TW" ? "合規與KYC" : "Compliance & KYC"}
+            </Link>
+            <span>|</span>
+            <Link href={localePath("/risk-fees")} className="text-indigo-600 hover:text-indigo-700 transition-colors">
+              {language === "ar" ? "المخاطر والرسوم" : language === "zh-CN" ? "风险与费用" : language === "zh-TW" ? "風險與費用" : "Risk & Fees"}
+            </Link>
           </div>
         </div>
 
-        {/* Important information */}
-        <div className="mt-14 border-t border-white/10 pt-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/50">Important information</p>
-          <div className="mt-4 max-w-4xl space-y-3 text-[13px] leading-relaxed text-white/55">
-            <p>
-              FIDERE TRUST LIMITED is not a bank and does not provide deposit-taking services. Any banking, custody,
-              payment or investment service referenced on this website may be provided by regulated third-party
-              institutions, subject to their own onboarding, terms and approval.
-            </p>
-            <p>
-              FIDERE does not provide legal, tax or investment advice unless separately authorised and documented.
-              Clients should consult their own professional advisers before entering into any arrangement.
-            </p>
-            <p>
-              Client acceptance and transactions are subject to KYC, KYB, sanctions screening, source-of-funds review,
-              risk assessment and ongoing monitoring.
-            </p>
-          </div>
-        </div>
 
-        <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-[13px] text-white/50 md:flex-row md:items-center md:justify-between">
-          <p>&copy; {new Date().getFullYear()} FIDERE TRUST LIMITED. All rights reserved.</p>
-          <p>Hong Kong</p>
-        </div>
       </div>
     </footer>
   )

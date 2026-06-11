@@ -9,11 +9,11 @@ const googleTagId = "G-DXNG1F7QFP"
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${companyLegalName} | Hong Kong Trust Services & Wealth Governance`,
+    default: `${companyLegalName} | Hong Kong Trust Company`,
     template: `%s | ${siteName}`,
   },
   description:
-    "FIDERE TRUST LIMITED is a Hong Kong-based trust services provider supporting families, entrepreneurs and corporate clients with trust administration, cross-border asset coordination and long-term wealth governance.",
+    "FIDERE TRUST 提供香港信托、家族信托与资产管理方案，服务全球家族、专业投资者与企业客户。",
   applicationName: siteName,
   authors: [{ name: siteName }],
   creator: siteName,

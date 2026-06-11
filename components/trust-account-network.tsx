@@ -64,8 +64,8 @@ export function TrustAccountNetwork() {
     <section className="py-24 bg-[#0a0a1a] relative overflow-hidden">
       {/* Background effects */}
       <div className="absolute inset-0">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-[#0b1f33]/10 rounded-full blur-[120px]" />
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#16324d]/10 rounded-full blur-[120px]" />
+        <div className="absolute top-0 right-0 w-96 h-96 bg-[#2563EB]/10 rounded-full blur-[120px]" />
+        <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#6366F1]/10 rounded-full blur-[120px]" />
       </div>
 
       {/* World map dots pattern */}
@@ -78,20 +78,20 @@ export function TrustAccountNetwork() {
               cx={100 + (i % 20) * 55 + Math.random() * 20}
               cy={100 + Math.floor(i / 20) * 80 + Math.random() * 30}
               r={2 + Math.random() * 2}
-              fill="#0b1f33"
+              fill="#2563EB"
               opacity={0.3 + Math.random() * 0.5}
             />
           ))}
           {/* Connection lines */}
-          <line x1="200" y1="200" x2="600" y2="150" stroke="#0b1f33" strokeWidth="1" opacity="0.3" />
-          <line x1="600" y1="150" x2="900" y2="200" stroke="#0b1f33" strokeWidth="1" opacity="0.3" />
-          <line x1="400" y1="300" x2="700" y2="250" stroke="#16324d" strokeWidth="1" opacity="0.3" />
+          <line x1="200" y1="200" x2="600" y2="150" stroke="#2563EB" strokeWidth="1" opacity="0.3" />
+          <line x1="600" y1="150" x2="900" y2="200" stroke="#2563EB" strokeWidth="1" opacity="0.3" />
+          <line x1="400" y1="300" x2="700" y2="250" stroke="#6366F1" strokeWidth="1" opacity="0.3" />
         </svg>
       </div>
 
       <div className="container mx-auto px-6 relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="inline-block px-4 py-1.5 bg-[#0b1f33]/20 text-[#c8a55e] text-sm font-medium rounded-full mb-4">
+          <span className="inline-block px-4 py-1.5 bg-[#2563EB]/20 text-[#60a5fa] text-sm font-medium rounded-full mb-4">
             {t.label}
           </span>
           <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">{t.title}</h2>

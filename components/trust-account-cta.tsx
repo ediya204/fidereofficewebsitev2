@@ -47,14 +47,14 @@ export function TrustAccountCTA() {
           <div className="flex flex-wrap justify-center gap-4">
             <Link
               href={`/${locale}/contact`}
-              className="inline-flex items-center gap-2 bg-[#0b1f33] text-white px-8 py-4 rounded-full font-medium hover:bg-[#16324d] transition group"
+              className="inline-flex items-center gap-2 bg-[#2563EB] text-white px-8 py-4 rounded-full font-medium hover:bg-[#1d4ed8] transition group"
             >
               {t.cta}
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Link>
             <Link
               href={`/${locale}/contact`}
-              className="inline-flex items-center gap-2 border border-gray-300 text-gray-700 px-8 py-4 rounded-full font-medium hover:border-[#0b1f33] hover:text-[#0b1f33] transition"
+              className="inline-flex items-center gap-2 border border-gray-300 text-gray-700 px-8 py-4 rounded-full font-medium hover:border-[#2563EB] hover:text-[#2563EB] transition"
             >
               {t.secondary}
             </Link>

@@ -107,9 +107,9 @@ export function OffshoreComparison() {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <div className="flex items-center justify-center gap-3 mb-6">
-            <div className="w-8 h-[1px] bg-[#0b1f33]" />
-            <span className="text-[#0b1f33] text-sm font-medium tracking-widest uppercase">{t.label}</span>
-            <div className="w-8 h-[1px] bg-[#0b1f33]" />
+            <div className="w-8 h-[1px] bg-[#4357ef]" />
+            <span className="text-[#4357ef] text-sm font-medium tracking-widest uppercase">{t.label}</span>
+            <div className="w-8 h-[1px] bg-[#4357ef]" />
           </div>
           <h2 className="text-3xl md:text-4xl font-light text-[#1a1a2e] mb-4">{t.title}</h2>
           <p className="text-gray-500 max-w-2xl mx-auto">{t.subtitle}</p>
@@ -121,7 +121,7 @@ export function OffshoreComparison() {
               <tr>
                 <th className="text-left p-4 text-gray-400 font-medium text-sm"></th>
                 <th className="p-4 text-center">
-                  <div className="bg-[#16324d] text-white font-semibold py-3 px-6 rounded-t-xl">{t.trustAccount}</div>
+                  <div className="bg-[#6366F1] text-white font-semibold py-3 px-6 rounded-t-xl">{t.trustAccount}</div>
                 </th>
                 <th className="p-4 text-center">
                   <div className="bg-gray-100 text-gray-500 font-semibold py-3 px-6 rounded-t-xl">{t.bankAccount}</div>
@@ -133,7 +133,7 @@ export function OffshoreComparison() {
                 <tr key={index} className="border-b border-gray-100 hover:bg-gray-50 transition-colors">
                   <td className="p-4 font-medium text-[#1a1a2e] text-sm">{row.category}</td>
                   <td className="p-4">
-                    <div className="flex items-start gap-3 bg-[#16324d]/5 border-l-2 border-[#16324d] p-4 rounded-r-lg">
+                    <div className="flex items-start gap-3 bg-[#6366F1]/5 border-l-2 border-[#6366F1] p-4 rounded-r-lg">
                       <Check className="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" />
                       <span className="text-gray-700 text-sm">{row.trust}</span>
                     </div>

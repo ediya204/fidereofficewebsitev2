@@ -185,12 +185,12 @@ export function PersonalTrustServices() {
   const { language } = useLanguage()
   const t = translations[language as keyof typeof translations] || translations.en
   const moduleStyles = [
-    { color: "var(--emq-primary)", softBg: "bg-[#eef1ff]", border: "group-hover:border-[#0b1f33]/45" },
-    { color: "var(--emq-primary-strong)", softBg: "bg-[#f2eaff]", border: "group-hover:border-[#b08a3c]/40" },
+    { color: "var(--emq-primary)", softBg: "bg-[#eef1ff]", border: "group-hover:border-[#4357ef]/45" },
+    { color: "var(--emq-primary-strong)", softBg: "bg-[#f2eaff]", border: "group-hover:border-[#672bff]/40" },
     { color: "var(--emq-danger)", softBg: "bg-[#fff0ee]", border: "group-hover:border-[#ff5c50]/45" },
-    { color: "var(--emq-ink-strong)", softBg: "bg-[#eff0f6]", border: "group-hover:border-[#0b1f33]/35" },
+    { color: "var(--emq-ink-strong)", softBg: "bg-[#eff0f6]", border: "group-hover:border-[#07072d]/35" },
     { color: "var(--emq-ink)", softBg: "bg-[#f2f4f8]", border: "group-hover:border-[#232937]/35" },
-    { color: "var(--emq-primary)", softBg: "bg-[#eef1ff]", border: "group-hover:border-[#0b1f33]/45" },
+    { color: "var(--emq-primary)", softBg: "bg-[#eef1ff]", border: "group-hover:border-[#4357ef]/45" },
   ]
 
   return (

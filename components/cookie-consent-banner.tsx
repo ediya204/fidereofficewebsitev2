@@ -65,7 +65,7 @@ export function CookieConsentBanner() {
         <div className="flex w-full max-w-full flex-col gap-2 self-stretch sm:flex-row sm:items-center sm:justify-end md:w-auto md:self-auto">
           <Link
             href={localePath("/privacy")}
-            className="rounded-sm border border-[#cfd5e3] px-4 py-2 text-center text-[11px] font-semibold tracking-[0.08em] text-[#0b1f33] transition hover:bg-[#f5f7ff]"
+            className="rounded-sm border border-[#cfd5e3] px-4 py-2 text-center text-[11px] font-semibold tracking-[0.08em] text-[#4357ef] transition hover:bg-[#f5f7ff]"
           >
             {text.settings}
           </Link>

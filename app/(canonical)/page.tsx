@@ -1,14 +1,9 @@
 import { Footer } from "@/components/footer"
 import { Header } from "@/components/header"
-import { AccountCoordination } from "@/components/home/account-coordination"
-import { ComplianceBanner } from "@/components/home/compliance-banner"
-import { HomeCta } from "@/components/home/home-cta"
-import { HomeHero } from "@/components/home/home-hero"
-import { OperatingFramework } from "@/components/home/operating-framework"
-import { SolutionsOverview } from "@/components/home/solutions-overview"
-import { TrustIndicators } from "@/components/home/trust-indicators"
-import { WhoWeServe } from "@/components/home/who-we-serve"
-import { WhyFidere } from "@/components/home/why-fidere"
+import { HeroSection } from "@/components/hero-section"
+import { IntroSection } from "@/components/intro-section"
+import { OffshoreOverview } from "@/components/offshore-overview"
+import { SolutionsSection } from "@/components/solutions-section"
 import { buildCanonicalPageMetadata, buildOrganizationJsonLd } from "@/lib/seo"
 
 export const metadata = buildCanonicalPageMetadata("home")
@@ -23,15 +18,10 @@ export default function Home() {
         }}
       />
       <Header />
-      <HomeHero />
-      <TrustIndicators />
-      <WhoWeServe />
-      <SolutionsOverview />
-      <AccountCoordination />
-      <OperatingFramework />
-      <WhyFidere />
-      <ComplianceBanner />
-      <HomeCta />
+      <HeroSection />
+      <IntroSection />
+      <OffshoreOverview />
+      <SolutionsSection />
       <Footer />
     </main>
   )

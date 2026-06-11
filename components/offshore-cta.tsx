@@ -42,7 +42,7 @@ export function OffshoreCTA() {
         </h2>
         <Link
           href="/contact"
-          className="inline-flex items-center justify-center bg-[#16324d] hover:bg-[#5558E3] text-white font-semibold px-8 py-4 rounded-lg transition-colors"
+          className="inline-flex items-center justify-center bg-[#6366F1] hover:bg-[#5558E3] text-white font-semibold px-8 py-4 rounded-lg transition-colors"
         >
           {t.cta}
         </Link>

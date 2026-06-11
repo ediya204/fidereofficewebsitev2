@@ -12,7 +12,7 @@ const translations = {
       {
         icon: "building",
         title: "Company Formation",
-        description: "We support international companies with incorporation and ongoing administration across established jurisdictions, including corporate migration where appropriate.",
+        description: "We support international companies with incorporation and management, offering top-tier global jurisdictions and seamless corporate migration services.",
       },
       {
         icon: "fileText",
@@ -171,12 +171,12 @@ export function CorporateServicesSection() {
   const { language } = useLanguage()
   const t = translations[language as keyof typeof translations] || translations.en
   const moduleStyles = [
-    { color: "#0b1f33", softBg: "bg-[#eef1ff]", border: "group-hover:border-[#0b1f33]/40" },
-    { color: "#b08a3c", softBg: "bg-[#f2eaff]", border: "group-hover:border-[#b08a3c]/40" },
+    { color: "#4357ef", softBg: "bg-[#eef1ff]", border: "group-hover:border-[#4357ef]/40" },
+    { color: "#672bff", softBg: "bg-[#f2eaff]", border: "group-hover:border-[#672bff]/40" },
     { color: "#ff5c50", softBg: "bg-[#fff0ee]", border: "group-hover:border-[#ff5c50]/40" },
-    { color: "#0b1f33", softBg: "bg-[#eff0f6]", border: "group-hover:border-[#0b1f33]/30" },
+    { color: "#07072d", softBg: "bg-[#eff0f6]", border: "group-hover:border-[#07072d]/30" },
     { color: "#33384f", softBg: "bg-[#f2f4f8]", border: "group-hover:border-[#33384f]/35" },
-    { color: "#0b1f33", softBg: "bg-[#edf3ff]", border: "group-hover:border-[#0b1f33]/40" },
+    { color: "#4357ef", softBg: "bg-[#edf3ff]", border: "group-hover:border-[#4357ef]/40" },
   ]
 
   return (
@@ -184,10 +184,10 @@ export function CorporateServicesSection() {
       <div className="container mx-auto px-6">
         {/* Section Header */}
         <div className="text-center mb-16 max-w-3xl mx-auto">
-          <div className="inline-block px-4 py-1.5 bg-[#eef1ff] rounded-md text-[#0b1f33] text-sm font-semibold mb-4 tracking-[0.08em] uppercase">
+          <div className="inline-block px-4 py-1.5 bg-[#eef1ff] rounded-md text-[#4357ef] text-sm font-semibold mb-4 tracking-[0.08em] uppercase">
             {t.sectionLabel}
           </div>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold text-[#0b1f33] mb-4">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold text-[#07072d] mb-4">
             {t.title}
           </h2>
           <p className="text-[#64748d] text-lg max-w-2xl mx-auto">
@@ -227,7 +227,7 @@ export function CorporateServicesSection() {
                 </div>
 
                 {/* Content */}
-                <h3 className="text-2xl font-semibold text-[#0b1f33] mb-3 transition-colors duration-300">
+                <h3 className="text-2xl font-semibold text-[#07072d] mb-3 transition-colors duration-300">
                   {service.title}
                 </h3>
                 <p className="text-[#64748d] leading-relaxed text-sm">

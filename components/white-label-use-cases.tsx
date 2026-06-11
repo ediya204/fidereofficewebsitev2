@@ -186,7 +186,7 @@ export function WhiteLabelUseCases() {
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
               <div className="flex items-baseline gap-4 mb-4">
-                <span className="text-6xl md:text-7xl font-bold text-[#0b1f33]/20">{t.case1.number}</span>
+                <span className="text-6xl md:text-7xl font-bold text-[#2563EB]/20">{t.case1.number}</span>
                 <h3 className="text-2xl md:text-3xl font-bold text-[#1a1a2e]">{t.case1.title}</h3>
               </div>
               <p className="text-lg text-gray-600 mb-8">{t.case1.subtitle}</p>
@@ -194,8 +194,8 @@ export function WhiteLabelUseCases() {
             <div className="space-y-6">
               {t.case1.benefits.map((benefit, index) => (
                 <div key={index} className="flex gap-4">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-[#0b1f33]/10 flex items-center justify-center">
-                    <benefit.icon className="w-5 h-5 text-[#0b1f33]" />
+                  <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-[#2563EB]/10 flex items-center justify-center">
+                    <benefit.icon className="w-5 h-5 text-[#2563EB]" />
                   </div>
                   <p className="text-gray-600 leading-relaxed">{benefit.text}</p>
                 </div>
@@ -210,7 +210,7 @@ export function WhiteLabelUseCases() {
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
               <div className="flex items-baseline gap-4 mb-4">
-                <span className="text-6xl md:text-7xl font-bold text-[#0b1f33]/20">{t.case2.number}</span>
+                <span className="text-6xl md:text-7xl font-bold text-[#2563EB]/20">{t.case2.number}</span>
                 <h3 className="text-2xl md:text-3xl font-bold text-[#1a1a2e]">{t.case2.title}</h3>
               </div>
               <p className="text-lg text-gray-600 mb-8">{t.case2.subtitle}</p>
@@ -218,8 +218,8 @@ export function WhiteLabelUseCases() {
             <div className="space-y-6">
               {t.case2.benefits.map((benefit, index) => (
                 <div key={index} className="flex gap-4">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-[#0b1f33]/10 flex items-center justify-center">
-                    <benefit.icon className="w-5 h-5 text-[#0b1f33]" />
+                  <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-[#2563EB]/10 flex items-center justify-center">
+                    <benefit.icon className="w-5 h-5 text-[#2563EB]" />
                   </div>
                   <p className="text-gray-600 leading-relaxed">{benefit.text}</p>
                 </div>

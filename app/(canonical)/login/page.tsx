@@ -7,50 +7,34 @@ export const metadata = buildCanonicalPageMetadata("login")
 
 export default function LoginPage() {
   return (
-    <main className="flex min-h-screen flex-col bg-paper">
-      <Header />
-      <section className="flex flex-1 items-center py-20">
-        <div className="container-page grid gap-14 lg:grid-cols-12 lg:items-center">
-          <div className="lg:col-span-6">
-            <p className="eyebrow">Client Portal</p>
-            <h1 className="mt-5 text-4xl leading-[1.1] font-semibold text-navy md:text-[48px]">Client portal</h1>
-            <p className="mt-6 max-w-lg text-lg leading-relaxed text-body">
-              Access to the FIDERE client portal is available only to approved clients and authorised representatives.
+    <main className="flex min-h-screen flex-col bg-white">
+      <Header forceDarkText={true} />
+      <section className="flex min-h-[70vh] items-center pt-24">
+        <div className="container mx-auto grid gap-10 px-6 py-20 lg:grid-cols-[1fr_420px] lg:items-center">
+          <div className="max-w-3xl">
+            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-[#4357ef]">
+              Client Access
             </p>
-            <p className="mt-5 max-w-lg text-[15px] leading-relaxed text-muted-foreground">
-              If you require access, please contact your FIDERE relationship contact or email{" "}
-              <a
-                href="mailto:info@fideretrust.com"
-                className="font-medium text-navy underline underline-offset-4 hover:text-gold"
-              >
-                info@fideretrust.com
-              </a>
-              .
+            <h1 className="text-4xl font-semibold leading-tight text-gray-950 md:text-5xl">
+              FIDERE TRUST LIMITED Client Login
+            </h1>
+            <p className="mt-6 text-lg leading-8 text-gray-600">
+              Secure access for approved clients and service enquiries. Account access is subject to onboarding,
+              verification and applicable Hong Kong compliance requirements.
             </p>
           </div>
-          <div className="lg:col-span-5 lg:col-start-8">
-            <div className="rounded-lg border border-line bg-white p-8 stripe-shadow md:p-10">
-              <h2 className="text-xl font-semibold text-navy">Sign in</h2>
-              <p className="mt-3 text-sm leading-relaxed text-body">
-                Portal credentials are issued during onboarding. Access is monitored and subject to our terms of use
-                and applicable compliance requirements.
-              </p>
-              <a
-                href="mailto:info@fideretrust.com?subject=Client%20portal%20access"
-                className="btn-primary mt-7 w-full"
-              >
-                Sign in
-              </a>
-              <div className="mt-6 border-t border-line pt-5">
-                <p className="text-[13px] leading-relaxed text-muted-foreground">
-                  Not yet a client?{" "}
-                  <Link href="/contact" className="font-medium text-navy underline underline-offset-4 hover:text-gold">
-                    Start a confidential discussion
-                  </Link>
-                  .
-                </p>
-              </div>
-            </div>
+          <div className="rounded-md border border-gray-200 bg-gray-50 p-8">
+            <h2 className="text-xl font-semibold text-gray-950">Access notice</h2>
+            <p className="mt-4 text-sm leading-6 text-gray-600">
+              Online account features may be available only to approved clients. For onboarding, trust account or
+              asset management support, contact the Hong Kong office.
+            </p>
+            <Link
+              href="/contact"
+              className="mt-6 inline-flex rounded-md bg-[#07072d] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#1c2454]"
+            >
+              Contact FIDERE TRUST
+            </Link>
           </div>
         </div>
       </section>

@@ -44,12 +44,12 @@ export function WhiteLabelCTA() {
       <div className="container mx-auto px-6">
         <div className="grid md:grid-cols-2 gap-8">
           {/* Partner CTA */}
-          <div className="bg-[#0b1f33] rounded-2xl p-10 text-white">
+          <div className="bg-[#2563EB] rounded-2xl p-10 text-white">
             <p className="text-lg mb-2">{t.title}</p>
             <h3 className="text-3xl md:text-4xl font-bold mb-8">{t.subtitle}</h3>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 bg-white text-[#0b1f33] px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+              className="inline-flex items-center gap-2 bg-white text-[#2563EB] px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
             >
               {t.cta}
               <ArrowRight className="w-5 h-5" />
@@ -61,7 +61,7 @@ export function WhiteLabelCTA() {
             <p className="text-lg text-gray-600 mb-8">{t.feature}</p>
             <Link
               href="/solutions"
-              className="inline-flex items-center gap-2 text-[#0b1f33] font-semibold hover:underline"
+              className="inline-flex items-center gap-2 text-[#2563EB] font-semibold hover:underline"
             >
               {t.featureCta}
               <ArrowRight className="w-5 h-5" />

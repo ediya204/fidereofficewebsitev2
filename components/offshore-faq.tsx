@@ -113,7 +113,7 @@ export function OffshoreFAQ() {
   return (
     <section className="py-24 bg-[#fafafa]">
       <div className="container mx-auto px-6">
-        <h2 className="text-3xl md:text-4xl font-semibold text-[#07072d] mb-12">{t.title}</h2>
+        <h2 className="text-3xl md:text-4xl font-semibold text-[#0b1f33] mb-12">{t.title}</h2>
 
         <div className="max-w-3xl space-y-4">
           {t.faqs.map((faq, index) => (
@@ -130,7 +130,7 @@ export function OffshoreFAQ() {
                 <span className="font-semibold text-[#1a1a2e] pr-4">{faq.question}</span>
                 <div
                   className={`w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ${
-                    openIndex === index ? "bg-[#6366F1] rotate-0" : "bg-gray-100 rotate-0"
+                    openIndex === index ? "bg-[#16324d] rotate-0" : "bg-gray-100 rotate-0"
                   }`}
                 >
                   {openIndex === index ? (

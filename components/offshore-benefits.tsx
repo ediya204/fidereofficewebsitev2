@@ -139,12 +139,12 @@ export function OffshoreBenefits() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-6 mb-16">
           <div>
-            <span className="text-[#6366F1] text-sm font-medium mb-3 block">{t.label}</span>
-            <h2 className="text-3xl md:text-4xl font-semibold text-[#07072d]">{t.title}</h2>
+            <span className="text-[#16324d] text-sm font-medium mb-3 block">{t.label}</span>
+            <h2 className="text-3xl md:text-4xl font-semibold text-[#0b1f33]">{t.title}</h2>
           </div>
           <Link
             href="/solutions"
-            className="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 rounded-full text-[#1a1a2e] hover:border-[#6366F1] hover:text-[#6366F1] transition-colors"
+            className="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 rounded-full text-[#1a1a2e] hover:border-[#16324d] hover:text-[#16324d] transition-colors"
           >
             {t.learnMore}
             <ArrowRight className="w-4 h-4" />
@@ -162,18 +162,18 @@ export function OffshoreBenefits() {
               onMouseEnter={() => setActiveIndex(index)}
             >
               {/* Icon */}
-              <div className="w-14 h-14 rounded-2xl bg-[#6366F1]/10 flex items-center justify-center mb-6">
-                <solution.icon className="w-6 h-6 text-[#6366F1]" />
+              <div className="w-14 h-14 rounded-2xl bg-[#16324d]/10 flex items-center justify-center mb-6">
+                <solution.icon className="w-6 h-6 text-[#16324d]" />
               </div>
 
               {/* Content */}
-              <h3 className="text-xl font-semibold text-[#07072d] mb-4">{solution.title}</h3>
+              <h3 className="text-xl font-semibold text-[#0b1f33] mb-4">{solution.title}</h3>
               <p className="text-gray-500 leading-relaxed mb-6 line-clamp-4">{solution.description}</p>
 
               {/* Learn More Link */}
               <Link
                 href={solution.link}
-                className="inline-flex items-center gap-2 text-[#6366F1] font-medium hover:gap-3 transition-all"
+                className="inline-flex items-center gap-2 text-[#16324d] font-medium hover:gap-3 transition-all"
               >
                 {t.learnMore}
                 <ArrowRight className="w-4 h-4" />
@@ -181,7 +181,7 @@ export function OffshoreBenefits() {
 
               {/* Active Indicator */}
               <div
-                className={`absolute bottom-0 left-8 right-8 h-1 bg-[#6366F1] rounded-t-full transition-opacity duration-300 ${
+                className={`absolute bottom-0 left-8 right-8 h-1 bg-[#16324d] rounded-t-full transition-opacity duration-300 ${
                   activeIndex === index ? "opacity-100" : "opacity-0"
                 }`}
               />

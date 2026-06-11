@@ -46,7 +46,7 @@ export function SolutionsCTA() {
           <p className="text-xl text-white/70 mb-10 max-w-2xl mx-auto">{t.description}</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href={localePath("/contact")}>
-              <Button size="lg" className="bg-[#4357ef] hover:bg-[#3b4ee0] text-white px-8 py-6 text-lg rounded-full">
+              <Button size="lg" className="bg-[#0b1f33] hover:bg-[#16324d] text-white px-8 py-6 text-lg rounded-full">
                 {t.cta}
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>

@@ -64,19 +64,19 @@ export function PersonalTrustHero() {
       </div>
 
       {/* Decorative Elements */}
-      <div className="absolute top-20 right-20 w-64 h-64 bg-[#4357ef]/10 rounded-full blur-3xl" />
-      <div className="absolute bottom-20 left-20 w-48 h-48 bg-[#672bff]/10 rounded-full blur-3xl" />
+      <div className="absolute top-20 right-20 w-64 h-64 bg-[#0b1f33]/10 rounded-full blur-3xl" />
+      <div className="absolute bottom-20 left-20 w-48 h-48 bg-[#b08a3c]/10 rounded-full blur-3xl" />
 
       <div className="container relative z-10 mx-auto px-6 py-32">
         <div className="max-w-4xl">
           <div className="flex items-center gap-3 mb-6">
-            <div className="w-8 h-px bg-[#4357ef]" />
-            <span className="text-[#4357ef] text-sm tracking-widest">{t.label}</span>
+            <div className="w-8 h-px bg-[#0b1f33]" />
+            <span className="text-[#0b1f33] text-sm tracking-widest">{t.label}</span>
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-semibold leading-tight mb-6">
             <span className="text-white">{t.titlePart1}</span>
             <br />
-            <span className="text-[#4357ef]">{t.titleHighlight}</span>
+            <span className="text-[#0b1f33]">{t.titleHighlight}</span>
           </h1>
           <p className="text-white/90 text-lg md:text-xl mb-4">{t.subtitle}</p>
           <p className="text-white/70 text-base md:text-lg max-w-2xl">{t.description}</p>

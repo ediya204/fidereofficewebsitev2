@@ -185,7 +185,7 @@ export function AccountTypeSelection() {
                     className={cn(
                       "flex h-8 w-8 shrink-0 items-center justify-center rounded-full border text-xs font-bold",
                       index === 0
-                        ? "border-[#4357ef] bg-[#4357ef] text-white"
+                        ? "border-[#0b1f33] bg-[#0b1f33] text-white"
                         : "border-[#d8e0ec] bg-white text-[#8795aa]",
                     )}
                   >
@@ -216,16 +216,16 @@ export function AccountTypeSelection() {
                   <Link
                     key={option.title}
                     href={localePath(option.href)}
-                    className="group block rounded-[8px] border border-[#dce4ef] bg-white p-5 shadow-[0_16px_48px_rgba(17,24,39,0.06)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#4357ef] hover:shadow-[0_24px_70px_rgba(67,87,239,0.14)]"
+                    className="group block rounded-[8px] border border-[#dce4ef] bg-white p-5 shadow-[0_16px_48px_rgba(17,24,39,0.06)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#0b1f33] hover:shadow-[0_24px_70px_rgba(67,87,239,0.14)]"
                   >
                     <div className="flex gap-4">
-                      <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-[8px] border border-[#d7e7ff] bg-[#f6fbff] text-[#1297ff] transition-colors group-hover:border-[#4357ef]/30 group-hover:bg-[#4357ef] group-hover:text-white">
+                      <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-[8px] border border-[#d7e7ff] bg-[#f6fbff] text-[#1297ff] transition-colors group-hover:border-[#0b1f33]/30 group-hover:bg-[#0b1f33] group-hover:text-white">
                         <Icon className="h-7 w-7" weight="duotone" />
                       </div>
                       <div className="min-w-0 flex-1">
                         <div className="flex items-start justify-between gap-4">
                           <h3 className="text-xl font-semibold text-[#121826]">{option.title}</h3>
-                          <div className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#f4f7fb] text-[#4357ef] transition-colors group-hover:bg-[#4357ef] group-hover:text-white">
+                          <div className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#f4f7fb] text-[#0b1f33] transition-colors group-hover:bg-[#0b1f33] group-hover:text-white">
                             <ArrowRight className="h-4 w-4" weight="bold" />
                           </div>
                         </div>
@@ -251,7 +251,7 @@ export function AccountTypeSelection() {
 
                 return (
                   <div key={item} className="flex items-center gap-3 rounded-[8px] border border-[#eef2f7] bg-[#fbfcfe] px-4 py-3">
-                    <Icon className="h-5 w-5 text-[#4357ef]" weight="duotone" />
+                    <Icon className="h-5 w-5 text-[#0b1f33]" weight="duotone" />
                     <span className="text-sm font-semibold leading-5 text-[#41516a]">{item}</span>
                   </div>
                 )
@@ -262,13 +262,13 @@ export function AccountTypeSelection() {
 
         <footer className="px-6 pb-8 text-center text-xs text-[#738198] sm:px-10 lg:px-12">
           <div className="mb-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
-            <Link href={localePath("/terms")} className="text-[#738198] hover:text-[#4357ef]">
+            <Link href={localePath("/terms")} className="text-[#738198] hover:text-[#0b1f33]">
               {t.footerLinks[0]}
             </Link>
-            <Link href={localePath("/privacy")} className="text-[#738198] hover:text-[#4357ef]">
+            <Link href={localePath("/privacy")} className="text-[#738198] hover:text-[#0b1f33]">
               {t.footerLinks[1]}
             </Link>
-            <Link href={localePath("/risk-fees")} className="text-[#738198] hover:text-[#4357ef]">
+            <Link href={localePath("/risk-fees")} className="text-[#738198] hover:text-[#0b1f33]">
               {t.footerLinks[2]}
             </Link>
           </div>

@@ -48,8 +48,8 @@ export function TrustAccountHero() {
     <section className="relative min-h-[80vh] flex items-center bg-[#0a0a1a] overflow-hidden">
       {/* Background gradient effect */}
       <div className="absolute inset-0">
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-[#2563EB]/20 rounded-full blur-[120px]" />
-        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-[#6366F1]/15 rounded-full blur-[120px]" />
+        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-[#0b1f33]/20 rounded-full blur-[120px]" />
+        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-[#16324d]/15 rounded-full blur-[120px]" />
       </div>
 
       {/* Grid pattern overlay */}
@@ -64,7 +64,7 @@ export function TrustAccountHero() {
 
       <div className="container mx-auto px-6 py-32 relative z-10">
         <div className="max-w-4xl">
-          <span className="inline-block px-4 py-1.5 bg-[#2563EB]/20 text-[#60a5fa] text-sm font-medium rounded-full mb-6">
+          <span className="inline-block px-4 py-1.5 bg-[#0b1f33]/20 text-[#c8a55e] text-sm font-medium rounded-full mb-6">
             {t.label}
           </span>
 
@@ -75,7 +75,7 @@ export function TrustAccountHero() {
           <div className="flex flex-wrap gap-4">
             <Link
               href={`/${locale}/contact`}
-              className="inline-flex items-center gap-2 bg-[#2563EB] text-white px-8 py-4 rounded-full font-medium hover:bg-[#1d4ed8] transition group"
+              className="inline-flex items-center gap-2 bg-[#0b1f33] text-white px-8 py-4 rounded-full font-medium hover:bg-[#16324d] transition group"
             >
               {t.cta1}
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />

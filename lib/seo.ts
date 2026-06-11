@@ -419,22 +419,22 @@ const pageKeywordGroups: Record<PageKey, KeywordGroup[]> = {
 const baseSeo = {
   en: {
     home: {
-      title: "Hong Kong Trust & Family Trust Asset Management",
+      title: "Hong Kong Trust Services & Wealth Governance",
       description:
-        "FIDERE TRUST provides Hong Kong trust, family trust and asset management solutions for global families, professional investors and enterprises.",
-      keywords: ["licensed trust company", "private trust", "wealth succession"],
+        "FIDERE TRUST LIMITED is a Hong Kong-based trust services provider supporting families, entrepreneurs and corporate clients with trust administration, cross-border asset coordination and long-term wealth governance.",
+      keywords: ["Hong Kong trust services", "wealth governance", "trust administration"],
     },
     about: {
-      title: "About FIDERE TRUST | Licensed Hong Kong Trust Company",
+      title: "About FIDERE TRUST LIMITED | Hong Kong Trust Services Provider",
       description:
-        "Learn about FIDERE TRUST, a Hong Kong licensed trust company focused on trust structuring, family governance and global asset management.",
-      keywords: ["licensed Hong Kong trust company", "trustee services"],
+        "FIDERE TRUST LIMITED is an independent Hong Kong trust services provider supporting families, entrepreneurs, corporate clients and professional advisers with trust administration and cross-border governance workflows.",
+      keywords: ["Hong Kong trust services provider", "independent trust administration"],
     },
     solutions: {
-      title: "Trust Solutions | Hong Kong Trust & Asset Management",
+      title: "Trust Administration & Cross-border Solutions | FIDERE TRUST LIMITED",
       description:
-        "Explore trust, custody and asset management solutions for private clients, family trusts, family offices and corporate clients.",
-      keywords: ["trust solutions", "trust custody", "asset protection"],
+        "Solutions for trust administration, family wealth governance, corporate trust and escrow support, cross-border account coordination and compliance-led documentation.",
+      keywords: ["trust administration", "cross-border solutions", "escrow support"],
     },
     whiteLabel: {
       title: "White Label Trust Platform | Hong Kong Trust Infrastructure",
@@ -455,10 +455,10 @@ const baseSeo = {
       keywords: ["personal trust", "family trust services", "succession planning"],
     },
     wealthManagement: {
-      title: "Asset Management | Trust-Based Wealth Management",
+      title: "Wealth Governance & Administration Support | FIDERE TRUST LIMITED",
       description:
-        "FIDERE TRUST supports trust-based asset management, global allocation and multi-currency portfolio administration.",
-      keywords: ["wealth management", "global asset allocation"],
+        "FIDERE TRUST LIMITED helps families and entrepreneurs organise the administrative framework around their assets, so that ownership, control, reporting and decision-making remain clear.",
+      keywords: ["wealth governance", "wealth administration support", "adviser coordination"],
     },
     familyOffice: {
       title: "Family Office & Family Trust Services in Hong Kong",
@@ -485,16 +485,16 @@ const baseSeo = {
       keywords: ["global payments", "trust account payments"],
     },
     contact: {
-      title: "Contact FIDERE TRUST | Hong Kong Trust Consultation",
+      title: "Contact FIDERE TRUST LIMITED | Hong Kong Office",
       description:
-        "Contact FIDERE TRUST for Hong Kong trust, family trust and asset management consultation.",
-      keywords: ["trust consultation", "Hong Kong trustee"],
+        "Contact FIDERE TRUST LIMITED to discuss trust administration, account coordination, corporate trust support or family wealth governance requirements.",
+      keywords: ["Hong Kong trust services enquiry", "confidential discussion"],
     },
     complianceKyc: {
-      title: "Compliance & KYC | Hong Kong Trust Onboarding",
+      title: "Compliance & KYC Framework | FIDERE TRUST LIMITED",
       description:
-        "Review FIDERE TRUST onboarding, KYC, KYB, AML and compliance standards for trust and asset management services.",
-      keywords: ["trust compliance", "KYC", "KYB"],
+        "Review the FIDERE TRUST LIMITED compliance framework covering client due diligence, source-of-funds review, sanctions screening, ongoing monitoring and record keeping.",
+      keywords: ["trust compliance", "KYC", "KYB", "compliance-led onboarding"],
     },
     regulatoryStatus: {
       title: "Regulatory Status | Trustee Ordinance Cap. 29",
@@ -970,46 +970,46 @@ export function buildPageMetadata(pageKey: PageKey, locale?: string): Metadata {
 
 const canonicalSeo: Record<CanonicalPageKey, SeoEntry> = {
   home: {
-    title: `${companyLegalName} | Hong Kong Trust Company`,
+    title: `${companyLegalName} | Hong Kong Trust Services & Wealth Governance`,
     description:
-      "FIDERE TRUST LIMITED is a Hong Kong trust company providing trust structuring, family trust, compliance-led custody and asset management services.",
-    keywords: ["FIDERE TRUST LIMITED", "Hong Kong trust company", "family trust", "asset management"],
+      "FIDERE TRUST LIMITED is a Hong Kong-based trust services provider supporting families, entrepreneurs and corporate clients with trust administration, cross-border asset coordination and long-term wealth governance.",
+    keywords: ["FIDERE TRUST LIMITED", "Hong Kong trust services", "wealth governance", "trust administration"],
   },
   about: {
-    title: `About ${companyLegalName} | Hong Kong Trust Services`,
+    title: `About ${companyLegalName} | Hong Kong Trust Services Provider`,
     description:
-      "Learn about FIDERE TRUST LIMITED, its Hong Kong trust company profile, governance focus, trustee responsibilities and institutional service approach.",
-    keywords: ["about FIDERE TRUST LIMITED", "Hong Kong trustee", "trust company profile"],
+      "FIDERE TRUST LIMITED is an independent Hong Kong trust services provider supporting families, entrepreneurs, corporate clients and professional advisers with trust administration and cross-border governance workflows.",
+    keywords: ["about FIDERE TRUST LIMITED", "Hong Kong trust services provider", "independent trust administration"],
   },
   services: {
-    title: `Trust Services | ${companyLegalName}`,
+    title: `Trust Administration & Cross-border Solutions | ${companyLegalName}`,
     description:
-      "Review FIDERE TRUST LIMITED trust services for private clients, family offices, corporate clients, custody, payments and fiduciary administration.",
-    keywords: ["trust services", "fiduciary services", "trust custody", "corporate trust services"],
+      "Solutions for trust and fiduciary administration, family wealth governance, corporate trust and escrow support, cross-border account coordination, wealth administration support and compliance-led documentation.",
+    keywords: ["trust administration", "cross-border solutions", "fiduciary administration", "escrow support"],
   },
   compliance: {
-    title: `Compliance & KYC | ${companyLegalName}`,
+    title: `Compliance & KYC Framework | ${companyLegalName}`,
     description:
-      "Understand the FIDERE TRUST LIMITED compliance, KYC, KYB, AML and onboarding standards for trust and asset management services in Hong Kong.",
-    keywords: ["trust compliance", "KYC", "KYB", "AML", "Hong Kong trust onboarding"],
+      "FIDERE TRUST LIMITED applies a compliance-led framework covering client due diligence, source-of-funds review, sanctions screening, transaction purpose review, ongoing monitoring and record keeping.",
+    keywords: ["trust compliance", "KYC", "KYB", "AML", "compliance-led onboarding"],
   },
   assetManagement: {
-    title: `Asset Management | ${companyLegalName}`,
+    title: `Wealth Governance & Administration Support | ${companyLegalName}`,
     description:
-      "Explore trust-based asset management, multi-currency portfolio administration and global asset allocation support from FIDERE TRUST LIMITED.",
-    keywords: ["asset management", "trust-based asset management", "global asset allocation"],
+      "FIDERE TRUST LIMITED helps families and entrepreneurs organise the administrative framework around their assets, so that ownership, control, reporting and decision-making remain clear.",
+    keywords: ["wealth governance", "wealth administration support", "family governance", "adviser coordination"],
   },
   contact: {
     title: `Contact ${companyLegalName} | Hong Kong Office`,
     description:
-      "Contact FIDERE TRUST LIMITED in Hong Kong for trust, family trust, compliance and asset management enquiries.",
-    keywords: ["contact FIDERE TRUST LIMITED", "Hong Kong trust consultation"],
+      "Contact FIDERE TRUST LIMITED to discuss trust administration, account coordination, corporate trust support or family wealth governance requirements.",
+    keywords: ["contact FIDERE TRUST LIMITED", "Hong Kong trust services enquiry"],
   },
   login: {
-    title: `Client Login | ${companyLegalName}`,
+    title: `Client Portal | ${companyLegalName}`,
     description:
-      "Access the FIDERE TRUST LIMITED client login page for trust account and service enquiries.",
-    keywords: ["FIDERE TRUST login", "client login", "trust account access"],
+      "Access to the FIDERE client portal is available only to approved clients and authorised representatives.",
+    keywords: ["FIDERE client portal", "client login", "approved client access"],
   },
 }
 

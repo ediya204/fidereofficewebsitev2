@@ -1,67 +1,42 @@
-"use client"
-
-import { MapPin, Mail, Phone } from "@/components/ui/app-icon"
-import { useLanguage } from "@/contexts/language-context"
-
-const translations = {
-  en: {
-    label: "Information",
-    title: "Where & how to find us",
-    officeTitle: "FIDERE TRUST LIMITED",
-    address: "RM 32, 1/F, Kaiser Estate Phase 3, KT Hok Yuen Street, Hung Hom, Hong Kong",
-  },
-  "zh-CN": {
-    label: "联系信息",
-    title: "如何找到我们",
-    officeTitle: "FIDERE TRUST LIMITED",
-    address: "香港红磡鹤园街凯旋工商中心第三期1楼32室",
-  },
-  "zh-TW": {
-    label: "聯繫資訊",
-    title: "如何找到我們",
-    officeTitle: "FIDERE TRUST LIMITED",
-    address: "香港紅磡鶴園街凱旋工商中心第三期1樓32室",
-  },
-  ar: {
-    label: "معلومات التواصل",
-    title: "موقعنا وطرق التواصل",
-    officeTitle: "FIDERE TRUST LIMITED",
-    address: "RM 32, 1/F, Kaiser Estate Phase 3, KT Hok Yuen Street, Hung Hom, Hong Kong",
-  },
-}
-
 export function ContactInfo() {
-  const { language } = useLanguage()
-  const t = translations[language as keyof typeof translations] || translations.en
-
   return (
-    <div>
-      <div className="mb-8">
-        <div className="text-sm text-[#2563EB] mb-2 uppercase tracking-wider">{t.label}</div>
-        <h2 className="text-3xl font-bold text-gray-900 mb-6">{t.title}</h2>
-      </div>
+    <div className="lg:border-l lg:border-line lg:pl-12">
+      <h2 className="text-2xl font-semibold text-navy md:text-3xl">Our office</h2>
 
-      <div className="space-y-6">
+      <div className="mt-8 space-y-8">
         <div>
-          <h3 className="font-bold text-gray-900 mb-2">{t.officeTitle}</h3>
-          <div className="flex items-start gap-3 text-gray-600">
-            <MapPin className="h-5 w-5 mt-1 text-[#2563EB]" />
-            <p>{t.address}</p>
-          </div>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">Registered office</p>
+          <p className="mt-3 text-[15px] font-semibold text-navy">FIDERE TRUST LIMITED</p>
+          <p className="mt-2 max-w-xs text-[15px] leading-relaxed text-body">
+            Room 32, 1/F, Kaiser Estate Phase 3, 11 Hok Yuen Street, Hung Hom, Kowloon, Hong Kong
+          </p>
         </div>
 
-        <div className="flex items-center gap-3">
-          <Mail className="h-5 w-5 text-[#2563EB]" />
-          <a href="mailto:info@fideretrust.com" className="text-gray-600 hover:text-[#2563EB]">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">Email</p>
+          <a
+            href="mailto:info@fideretrust.com"
+            className="mt-3 inline-block text-[15px] font-medium text-navy underline underline-offset-4 transition-colors hover:text-gold"
+          >
             info@fideretrust.com
           </a>
         </div>
 
-        <div className="flex items-center gap-3">
-          <Phone className="h-5 w-5 text-[#2563EB]" />
-          <a href="tel:+85251286593" className="text-gray-600 hover:text-[#2563EB]">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">Phone</p>
+          <a
+            href="tel:+85251286593"
+            className="mt-3 inline-block text-[15px] font-medium text-navy underline underline-offset-4 transition-colors hover:text-gold"
+          >
             +852 5128 6593
           </a>
+        </div>
+
+        <div className="border-t border-line pt-8">
+          <p className="text-[13px] leading-relaxed text-muted-foreground">
+            FIDERE TRUST LIMITED is not a bank and does not provide deposit-taking services. Client acceptance is
+            subject to KYC, source-of-funds review, risk assessment and ongoing monitoring.
+          </p>
         </div>
       </div>
     </div>

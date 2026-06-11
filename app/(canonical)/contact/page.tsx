@@ -10,9 +10,9 @@ export const metadata = buildCanonicalPageMetadata("contact")
 export default function ContactPage() {
   return (
     <main className="flex min-h-screen flex-col">
-      <Header forceDarkText={false} />
+      <Header />
       <ContactHero />
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-7xl mx-auto px-6 py-16">
+      <div className="container-page grid grid-cols-1 gap-14 py-16 lg:grid-cols-[1fr_360px] lg:py-24">
         <ContactForm />
         <ContactInfo />
       </div>
